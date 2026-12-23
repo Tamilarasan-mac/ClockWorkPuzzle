@@ -29,6 +29,35 @@ The goal of ClockWorkPuzzle is to arrange all boxes in the correct order by swap
 ### Win Condition
 The player wins when all boxes in the starting configuration have their original color intact through the linked chain. The `Manager.winCheck()` method iterates through each starting box and verifies that the color remains consistent along the chain.
 
+## Game Setup
+Follow these steps to set up and start playing ClockWorkPuzzle:
+
+1. **Build and Run the Game**
+   - Open the project in Unity Hub
+   - Select the appropriate scene in the Build Settings
+   - Build the project for your target platform (StandaloneOSX by default)
+   - Run the built application
+
+2. **Starting the Game**
+   - Upon launching, the game will display the puzzle board with boxes connected in a linked list
+   - The boxes are initially arranged in a randomized or pre-configured state
+
+3. **Game Controls**
+   - **Click on a box** - Select or interact with that box
+   - **Click the Swap Button** - This will swap the first two boxes from the manager's box list
+   - After each swap, the game automatically checks if the puzzle has been solved
+
+4. **How to Solve the Puzzle**
+   - Observe the initial color configuration of the starting boxes
+   - Swap adjacent boxes by clicking the Swap Button
+   - The goal is to arrange all boxes so that the color chain from each starting box remains consistent
+   - When all boxes maintain their original colors through the linked chain, you win!
+
+5. **Win Condition**
+   - The game validates the win condition after each move
+   - You win when all starting boxes have their original color intact throughout their linked chain
+   - The `Manager.winCheck()` method handles this validation automatically
+
 ## Project Structure
 
 ```
