@@ -1,0 +1,256 @@
+# Unity Project gitignore
+# Reference: https://github/github/gitignore/blob/master/Unity.gitignore
+
+# Build outputs
+Library/
+Obj/
+Build/
+Builds/
+
+# Unity User Settings
+UserSettings/
+
+# Visual Studio
+*.csproj
+*.sln
+*.user
+*.suo
+.vscode/
+*.pidb
+
+# OS-specific
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+.CleanUp.Folders
+ehthumbs.db
+Thumbs.db
+
+# Asset store packages
+.packages
+
+# Temporary
+Temp/
+Logs/
+
+# Firebase
+google-services.json
+
+# Facebook SDK (if used)
+.facebook
+.Facebook
+
+# Package Manager
+Library/PackageCache/
+
+# Unity packages
+*.unitypackage
+
+# Asset bundles
+*.assetbundle
+*.assetbundle.cache
+
+# Scene files
+*.unity
+
+# Scene meta files
+*.meta
+
+# Prefab files
+*.prefab
+*.prefab.meta
+
+# Odin Inspector
+odinSerializer/
+
+# DOTS
+dots/
+
+# ML-Agents
+ml-Agents/
+
+# Rewired
+rewired/
+
+# Playmaker
+playmaker/
+
+# Node Canvas
+nodeCanvas/
+
+# Unite
+unite/
+
+# Bolt (visual scripting)
+bolt/
+
+# Physics data
+*.physics
+
+# Audio Mixer
+*.mixer
+*.mixergroup
+*.mixersnapshot
+
+# Audio
+*.ac
+*.ausource
+*.al
+*.ao
+*.af
+*.as
+
+# Textures
+*.texture
+*.texture2d
+*.cubemap
+*.atlas
+
+# Materials
+*.material
+*.shader
+
+# Animations
+*.anim
+
+# Terrain
+*.terrain
+*.terrainlayer
+*.heightmap
+*.trees
+*.grass
+
+# Avatar
+*.avatarmask
+*.avatarquery
+*.avatarprofile
+
+# Override controllers
+*.overridecontroller
+
+# Render texture
+*.rendertexture
+
+# Expose
+*.expose
+
+# Render settings
+*.rendermode
+
+# Physics settings
+*.physicssettings
+
+# Asset import settings
+*.importsettings
+
+# Asset database
+*.assetdb
+
+# AddressableAssets
+Library/AddressableAssets*
+
+# Addressables backup
+*.addressables
+
+# GDC
+.gdc
+
+# Odin
+.odin
+
+# PropertyModification
+*.modjson
+
+# UnityConnect
+.unityconnect
+
+# Google Cloud
+.google
+
+# AWS
+.aws
+
+# Alibaba
+.alibaba
+
+# Dropbox
+.dropbox
+
+# OneDrive
+.onedrive
+
+# iCloud
+.icloud
+
+# Steam
+Steam
+
+# Itch.io
+itch.io
+
+# PlayFab
+.playfab
+
+# Apple
+.apple
+
+# Oculus
+.Oculus
+
+# Quixel
+.Quixel
+
+# Amazon
+.amazon
+
+# Microsoft
+.Microsoft
+
+# Twitter
+.twitter
+
+# Instagram
+.instagram
+
+# TikTok
+.tiktok
+
+# YouTube
+.youtube
+
+# Vimeo
+.vimeo
+
+# Twitch
+.twitch
+
+# Discord
+.discord
+
+# Slack
+.slack
+
+# Reddit
+.reddit
+
+# GitHub
+.github
+
+# GitLab
+.gitlab
+
+# Azure
+.azure
+
+# Alibaba
+.alibaba
+
+# Dropbox
+.dropbox
+
+# OneDrive
+.onedrive
+
+# iCloud
+.icloud
